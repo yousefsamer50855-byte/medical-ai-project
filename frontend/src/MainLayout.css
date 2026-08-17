@@ -1,0 +1,9 @@
+.main-layout {
+  min-height: 100vh;
+}
+
+.main-content {
+  margin-left: 250px;
+
+  min-height: 100vh;
+}

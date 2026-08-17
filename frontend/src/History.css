@@ -1,0 +1,164 @@
+
+.history-page {
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+.history-header {
+  background: white;
+  padding: 25px 40px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.history-header h1 {
+  margin: 0 0 5px;
+}
+
+.history-header p {
+  margin: 0;
+  color: #666;
+}
+
+.history-content {
+  padding: 40px;
+}
+
+.history-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.history-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.history-top h2 {
+  margin: 0 0 5px;
+}
+
+.history-top p {
+  margin: 0;
+  color: #777;
+}
+
+.new-analysis-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.new-analysis-button:hover {
+  background: #1d4ed8;
+}
+
+.history-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+.history-table th,
+.history-table td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.history-table th {
+  background: #f8fafc;
+  font-weight: 600;
+}
+
+.history-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.history-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.history-status.completed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.history-status.processing {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.history-status.failed {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.history-view-button {
+  background: #eff6ff;
+  color: #2563eb;
+  border: 1px solid #bfdbfe;
+  padding: 8px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.history-view-button:hover {
+  background: #dbeafe;
+}
+
+.history-error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 14px;
+  border-radius: 8px;
+}
+
+.no-history {
+  text-align: center;
+  padding: 50px 20px;
+  color: #666;
+}
+
+.no-history h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 700px) {
+  .history-content {
+    padding: 20px;
+  }
+
+  .history-header {
+    padding: 20px;
+  }
+
+  .history-card {
+    padding: 20px;
+  }
+
+  .history-top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+}
